@@ -1,0 +1,378 @@
+{
+  "2024": {
+    "studentInfo": [
+      {
+        "studentId": "2024001",
+        "name": "韩磊",
+        "gender": "男",
+        "className": "2024级1班",
+        "major": "计算机科学",
+        "admissionDate": "2024-09-01",
+        "phone": "13800005111",
+        "guardian": "韩建军",
+        "guardianPhone": "13900006111",
+        "dormitory": "D-101"
+      },
+      {
+        "studentId": "2024002",
+        "name": "许静",
+        "gender": "女",
+        "className": "2024级1班",
+        "major": "软件工程",
+        "admissionDate": "2024-09-01",
+        "phone": "13800005112",
+        "guardian": "许文涛",
+        "guardianPhone": "13900006112",
+        "dormitory": "D-102"
+      },
+      {
+        "studentId": "2024003",
+        "name": "郭晨",
+        "gender": "男",
+        "className": "2024级2班",
+        "major": "数据科学",
+        "admissionDate": "2024-09-01",
+        "phone": "13800005113",
+        "guardian": "郭志国",
+        "guardianPhone": "13900006113",
+        "dormitory": "D-203"
+      },
+      {
+        "studentId": "2024004",
+        "name": "罗欣",
+        "gender": "女",
+        "className": "2024级2班",
+        "major": "人工智能",
+        "admissionDate": "2024-09-01",
+        "phone": "13800005114",
+        "guardian": "罗海英",
+        "guardianPhone": "13900006114",
+        "dormitory": "D-204"
+      }
+    ],
+    "studentScores": [
+      {
+        "studentId": "2024001",
+        "name": "韩磊",
+        "className": "2024级1班",
+        "chinese": 110,
+        "math": 118,
+        "english": 114,
+        "physics": 92,
+        "chemistry": 89
+      },
+      {
+        "studentId": "2024002",
+        "name": "许静",
+        "className": "2024级1班",
+        "chinese": 119,
+        "math": 125,
+        "english": 120,
+        "physics": 96,
+        "chemistry": 93
+      },
+      {
+        "studentId": "2024003",
+        "name": "郭晨",
+        "className": "2024级2班",
+        "chinese": 108,
+        "math": 116,
+        "english": 110,
+        "physics": 90,
+        "chemistry": 87
+      },
+      {
+        "studentId": "2024004",
+        "name": "罗欣",
+        "className": "2024级2班",
+        "chinese": 122,
+        "math": 127,
+        "english": 123,
+        "physics": 98,
+        "chemistry": 95
+      }
+    ]
+  },
+  "2025": {
+    "studentInfo": [
+      {
+        "studentId": "2025001",
+        "name": "李明",
+        "gender": "男",
+        "className": "2025级1班",
+        "major": "计算机科学",
+        "admissionDate": "2025-09-01",
+        "phone": "13800001111",
+        "guardian": "李建国",
+        "guardianPhone": "13900002111",
+        "dormitory": "A-301"
+      },
+      {
+        "studentId": "2025002",
+        "name": "王雪",
+        "gender": "女",
+        "className": "2025级1班",
+        "major": "软件工程",
+        "admissionDate": "2025-09-01",
+        "phone": "13800001112",
+        "guardian": "王海峰",
+        "guardianPhone": "13900002112",
+        "dormitory": "A-302"
+      },
+      {
+        "studentId": "2025003",
+        "name": "张晨",
+        "gender": "男",
+        "className": "2025级2班",
+        "major": "数据科学",
+        "admissionDate": "2025-09-01",
+        "phone": "13800001113",
+        "guardian": "张国强",
+        "guardianPhone": "13900002113",
+        "dormitory": "B-205"
+      },
+      {
+        "studentId": "2025004",
+        "name": "陈瑶",
+        "gender": "女",
+        "className": "2025级2班",
+        "major": "人工智能",
+        "admissionDate": "2025-09-01",
+        "phone": "13800001114",
+        "guardian": "陈伟",
+        "guardianPhone": "13900002114",
+        "dormitory": "B-206"
+      }
+    ],
+    "studentScores": [
+      {
+        "studentId": "2025001",
+        "name": "李明",
+        "className": "2025级1班",
+        "chinese": 112,
+        "math": 120,
+        "english": 115,
+        "physics": 93,
+        "chemistry": 90
+      },
+      {
+        "studentId": "2025002",
+        "name": "王雪",
+        "className": "2025级1班",
+        "chinese": 118,
+        "math": 126,
+        "english": 121,
+        "physics": 95,
+        "chemistry": 94
+      },
+      {
+        "studentId": "2025003",
+        "name": "张晨",
+        "className": "2025级2班",
+        "chinese": 109,
+        "math": 117,
+        "english": 111,
+        "physics": 91,
+        "chemistry": 88
+      },
+      {
+        "studentId": "2025004",
+        "name": "陈瑶",
+        "className": "2025级2班",
+        "chinese": 121,
+        "math": 128,
+        "english": 124,
+        "physics": 97,
+        "chemistry": 96
+      }
+    ]
+  },
+  "2026": {
+    "studentInfo": [
+      {
+        "studentId": "2026001",
+        "name": "赵一凡",
+        "gender": "男",
+        "className": "2026级1班",
+        "major": "计算机科学",
+        "admissionDate": "2026-09-01",
+        "phone": "13800003111",
+        "guardian": "赵振华",
+        "guardianPhone": "13900004111",
+        "dormitory": "C-101"
+      },
+      {
+        "studentId": "2026002",
+        "name": "孙雨桐",
+        "gender": "女",
+        "className": "2026级1班",
+        "major": "信息安全",
+        "admissionDate": "2026-09-01",
+        "phone": "13800003112",
+        "guardian": "孙立军",
+        "guardianPhone": "13900004112",
+        "dormitory": "C-102"
+      },
+      {
+        "studentId": "2026003",
+        "name": "周子轩",
+        "gender": "男",
+        "className": "2026级2班",
+        "major": "软件工程",
+        "admissionDate": "2026-09-01",
+        "phone": "13800003113",
+        "guardian": "周文斌",
+        "guardianPhone": "13900004113",
+        "dormitory": "C-203"
+      },
+      {
+        "studentId": "2026004",
+        "name": "吴梦洁",
+        "gender": "女",
+        "className": "2026级2班",
+        "major": "人工智能",
+        "admissionDate": "2026-09-01",
+        "phone": "13800003114",
+        "guardian": "吴强",
+        "guardianPhone": "13900004114",
+        "dormitory": "C-204"
+      }
+    ],
+    "studentScores": [
+      {
+        "studentId": "2026001",
+        "name": "赵一凡",
+        "className": "2026级1班",
+        "chinese": 116,
+        "math": 122,
+        "english": 118,
+        "physics": 94,
+        "chemistry": 91
+      },
+      {
+        "studentId": "2026002",
+        "name": "孙雨桐",
+        "className": "2026级1班",
+        "chinese": 123,
+        "math": 129,
+        "english": 126,
+        "physics": 98,
+        "chemistry": 95
+      },
+      {
+        "studentId": "2026003",
+        "name": "周子轩",
+        "className": "2026级2班",
+        "chinese": 111,
+        "math": 119,
+        "english": 114,
+        "physics": 90,
+        "chemistry": 89
+      },
+      {
+        "studentId": "2026004",
+        "name": "吴梦洁",
+        "className": "2026级2班",
+        "chinese": 120,
+        "math": 127,
+        "english": 122,
+        "physics": 96,
+        "chemistry": 93
+      }
+    ]
+  },
+  "2023": {
+    "studentInfo": [
+      {
+        "studentId": "2023001",
+        "name": "梁博",
+        "gender": "男",
+        "className": "2023级1班",
+        "major": "计算机科学",
+        "admissionDate": "2023-09-01",
+        "phone": "13800007111",
+        "guardian": "梁志华",
+        "guardianPhone": "13900008111",
+        "dormitory": "E-101"
+      },
+      {
+        "studentId": "2023002",
+        "name": "宋妍",
+        "gender": "女",
+        "className": "2023级1班",
+        "major": "信息安全",
+        "admissionDate": "2023-09-01",
+        "phone": "13800007112",
+        "guardian": "宋国安",
+        "guardianPhone": "13900008112",
+        "dormitory": "E-102"
+      },
+      {
+        "studentId": "2023003",
+        "name": "郑凯",
+        "gender": "男",
+        "className": "2023级2班",
+        "major": "软件工程",
+        "admissionDate": "2023-09-01",
+        "phone": "13800007113",
+        "guardian": "郑立群",
+        "guardianPhone": "13900008113",
+        "dormitory": "E-203"
+      },
+      {
+        "studentId": "2023004",
+        "name": "谢岚",
+        "gender": "女",
+        "className": "2023级2班",
+        "major": "人工智能",
+        "admissionDate": "2023-09-01",
+        "phone": "13800007114",
+        "guardian": "谢海峰",
+        "guardianPhone": "13900008114",
+        "dormitory": "E-204"
+      }
+    ],
+    "studentScores": [
+      {
+        "studentId": "2023001",
+        "name": "梁博",
+        "className": "2023级1班",
+        "chinese": 117,
+        "math": 123,
+        "english": 119,
+        "physics": 95,
+        "chemistry": 92
+      },
+      {
+        "studentId": "2023002",
+        "name": "宋妍",
+        "className": "2023级1班",
+        "chinese": 124,
+        "math": 130,
+        "english": 127,
+        "physics": 99,
+        "chemistry": 96
+      },
+      {
+        "studentId": "2023003",
+        "name": "郑凯",
+        "className": "2023级2班",
+        "chinese": 112,
+        "math": 120,
+        "english": 115,
+        "physics": 91,
+        "chemistry": 90
+      },
+      {
+        "studentId": "2023004",
+        "name": "谢岚",
+        "className": "2023级2班",
+        "chinese": 121,
+        "math": 128,
+        "english": 124,
+        "physics": 97,
+        "chemistry": 94
+      }
+    ]
+  }
+}

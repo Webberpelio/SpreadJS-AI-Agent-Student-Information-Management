@@ -18,6 +18,9 @@ export {
 const allToolsArray: ToolDef[] = Object.values(defs) as ToolDef[];
 const toolMap = new Map(allToolsArray.map((t) => [t.name, t]));
 
+console.log('defs: ', defs);
+console.log('allToolsArray: ', allToolsArray);
+
 /**
  * 给 streamText 的 tools 配置。
  * - 客户端工具（有 handler）：仅 schema，由前端 onToolCall 拦截

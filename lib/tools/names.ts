@@ -13,6 +13,7 @@ export const baseToolNames = [
 	"goal_seek", "trace_dependencies",
 	// IO + 外部
 	"import_file", "export_file", "web_search", "fetch_url", "execute_code",
+	"load_student_template",
 	// 图片插入（上传图片直接可用，无需进 shape 模块）
 	"add_picture",
 ] as const;

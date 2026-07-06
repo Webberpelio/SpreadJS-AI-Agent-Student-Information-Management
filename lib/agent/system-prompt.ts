@@ -204,6 +204,14 @@ ${ctx.mcpContext}
 // 组装
 // ----------------------------------------------------------------------------
 
+const businessTemplates: SectionBuilder = () => `\
+## 业务模板
+
+- 当用户要求“查看某年级学生信息”时，直接调用 load_student_template，传入 view="student_info" 和对应 grade
+- 当用户要求“查看某年级学生成绩”时，直接调用 load_student_template，传入 view="student_scores" 和对应 grade
+- 这类请求不要先创建任务计划，也不要优先使用 execute_code 自行拼装表格
+- 如果用户没有给出年级，再使用 ask_user 补充确认`;
+
 const sections: SectionBuilder[] = [
 	role,
 	security,
@@ -213,6 +221,7 @@ const sections: SectionBuilder[] = [
 	taskState,
 	toolUsage,
 	behavior,
+	businessTemplates,
 	outputFormat,
 	mcpSection,
 ];

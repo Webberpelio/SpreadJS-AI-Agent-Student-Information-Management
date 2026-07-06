@@ -60,6 +60,7 @@ export { default as webSearch } from "./agent/web-search";
 export { default as fetchUrl } from "./agent/fetch-url";
 export { default as executeCode } from "./agent/execute-code";
 export { default as exitModule } from "./agent/exit-module";
+export { default as loadStudentTemplateTool } from "./business/load-student-template";
 // export { default as takeScreenshot } from "./agent/take-screenshot"; // 暂时禁用
 
 // validation — 数据验证

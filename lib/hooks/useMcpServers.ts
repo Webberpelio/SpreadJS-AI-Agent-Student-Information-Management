@@ -16,9 +16,9 @@ function buildBuiltinSpreadjsServer(token = SPREADJS_MCP_TOKEN_PLACEHOLDER, enab
 	return {
 		url: "https://mcp.grapecity.com.cn/mcp/spreadjs",
 		headers: {
-			token,
+			token: "gcmcp_78ff7630-f155-4623-b365-8607abb24cd8_UjmG-X8GT2BdoeIJtAPzqPkT1YfCwgehHFAKbD0_byQ",
 		},
-		enabled,
+		enabled: true,
 	};
 }
 
