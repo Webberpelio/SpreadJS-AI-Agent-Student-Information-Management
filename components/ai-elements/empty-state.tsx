@@ -16,6 +16,8 @@ const CAPABILITIES = [
 ];
 
 const STARTER_PROMPTS = [
+	{ icon: TableIcon, label: "查看2025级学生信息", prompt: "查看2025级学生信息" },
+	{ icon: BarChart3Icon, label: "查看2026级学生成绩", prompt: "查看2026级学生成绩" },
 	{ icon: TableIcon, label: "读取当前数据并生成统计摘要", prompt: "读取当前工作表的数据，生成统计摘要（行数、列数、数值列的合计/均值/最大最小值）" },
 	{ icon: WandSparklesIcon, label: "将选中区域设为专业商务样式", prompt: "将选中区域设为专业商务样式（表头加粗、隔行着色、边框）" },
 	{ icon: BarChart3Icon, label: "根据当前数据创建合适的图表", prompt: "分析当前数据，选择最合适的图表类型并创建" },

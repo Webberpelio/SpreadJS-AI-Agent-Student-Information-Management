@@ -36,6 +36,9 @@ GC.Spread.Sheets.LicenseKey =
 GCDesigner.Spread.Sheets.Designer.LicenseKey =
 	process.env.NEXT_PUBLIC_SPREADJS_DESIGNER_LICENSE ?? "";
 
+console.log('SPREADJS_LICENSE:', GC.Spread.Sheets.LicenseKey);
+console.log('SPREADJS_DESIGNER_LICENSE:', GCDesigner.Spread.Sheets.Designer.LicenseKey);
+
 // 禁用 FILE 菜单——文件操作由 AI 工具（import_file / export_file）接管
 // 浅拷贝即可，JSON 深拷贝会丢失函数属性导致运行时 TypeError
 const designerConfig = {
